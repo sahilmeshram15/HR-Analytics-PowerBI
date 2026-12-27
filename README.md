@@ -64,10 +64,10 @@ HR-Analytics-PowerBI/
 
 ## Notes
 
-- The `.pbix` file is the editable Power BI report.
-- Screenshots are exported from the accompanying five-page PDF preview.
-- Dataset provenance and detailed DAX documentation were not included in the supplied project materials; add those details if you can verify them.
-- Before making the repository public, confirm that the underlying dataset is permitted to be shared and contains no confidential or personally identifiable employee information.
+- The `.pbix` file contains the interactive Power BI dashboard.
+- Dashboard screenshots are provided in the `Screenshots` folder for preview.
+- The report presents HR workforce, salary, attrition, and performance insights.
+- This project is created for learning and portfolio demonstration purposes.
 
 ---
 **Project:** HR Analytics Dashboard  
